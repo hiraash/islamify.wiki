@@ -11,6 +11,10 @@ The following lists will be available
 - **Want to listen** - Available only for a logged in user. The user's playlist. List of all the lectures in the order it was added.
 - **Listened** - All lectures that user started listening to. Completed once will be shown differently. The once that are half way can be played from the place it was last paused/stopped.
 
+##Player
+The player at a given time can play one or part of a Lecture. It will have the standard controls to Play/Pause, Volume Control, Mute, Timeline, and display basic details about the lecture such as the title and the Speaker and so on. In addition the user can favorite or rate a lecture while it is playing. In case of lectures that have multiple files, the player will provision moving between files/parts. 
+##Playlist/Want to Listen
+The playlist will be alongside to the player, which can contain any amount of lectures. They will play in the order they were added. Only limited number will be shown in the Playlist. All of the playlist can be seen in the **Want to Listen** menu.
 #Scenarios
 Based on the user's login state the following menu items will be shown.
 ###Anonymous User
